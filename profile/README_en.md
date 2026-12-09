@@ -1,38 +1,19 @@
 # EasyKiConverter
 
-English | [简体中文](README.md)
+[简体中文](https://github.com/EasyKiconverter/.github/blob/main/profile/README.md) | English
 
-**Open-source EDA conversion tools and infrastructure for electronic engineers.**
+EasyKiConverter converts LCSC and EasyEDA component data into EDA libraries, reducing the work of drawing symbols and footprints by hand.
 
-EasyKiconverter is the GitHub organization behind EasyKiConverter and its related open-source projects. We build tools that help engineers obtain, convert, validate, and integrate electronic component library data across EDA workflows.
+The main project provides a desktop application and a command-line tool for Windows, Linux, and macOS. Released versions include KiCad and Altium library export; see the release notes for the formats, features, and limitations of each version.
 
-## Current Project
+- [Source code and usage](https://github.com/EasyKiconverter/EasyKiConverter)
+- [Download releases](https://github.com/EasyKiconverter/EasyKiConverter/releases)
+- [Documentation](https://easykiconverter.github.io/EasyKiConverter/)
 
-* [EasyKiConverter](https://github.com/EasyKiconverter/EasyKiConverter) — Qt 6 / C++17 desktop and CLI converter for LCSC and EasyEDA component data
-* [Documentation](https://easykiconverter.github.io/EasyKiConverter/)
-* [Releases](https://github.com/EasyKiconverter/EasyKiConverter/releases)
-* [Discussions](https://github.com/EasyKiconverter/EasyKiConverter/discussions)
-* [Contributing](https://github.com/EasyKiconverter/EasyKiConverter/blob/master/docs/developer/CONTRIBUTING_en.md)
+## Get involved
 
-## Organization Direction
+Found a problem or have an idea? Open an [issue](https://github.com/EasyKiconverter/EasyKiConverter/issues), join a [discussion](https://github.com/EasyKiconverter/EasyKiConverter/discussions), or visit the [mailing list](https://groups.google.com/g/easykiconverter).
 
-The organization may host complementary projects around the converter, including:
+We welcome contributions to code, testing, and documentation, including AI-assisted work. To get started, see the [contributing guide](https://github.com/EasyKiconverter/EasyKiConverter/blob/master/docs/developer/CONTRIBUTING_en.md) and our [statement on AI-assisted contributions](https://github.com/EasyKiconverter/EasyKiConverter/issues/238).
 
-* An official project website and documentation portal
-* Reusable conversion libraries and SDKs for application and automation integrations
-* Format test suites, reference fixtures, and validation tools
-* Supporting utilities for packaging, data processing, and EDA workflows
-
-These projects will be announced separately when they are created and ready for use. Planned projects should not be interpreted as currently available products.
-
-## Capability Boundary
-
-The latest stable EasyKiConverter release provides KiCad library export.
-
-The `master` branch is the development line for the shared intermediate representation and Altium Designer library export. Check the corresponding Release notes before relying on development-branch capabilities in a stable package.
-
-## Platforms and License
-
-Release packages are provided for supported architectures on **Windows · Linux · macOS**.
-
-EasyKiConverter is licensed under the [GPL3.0](https://github.com/EasyKiconverter/EasyKiConverter/blob/master/LICENSE).
+EasyKiConverter is licensed under [GPL-3.0](https://github.com/EasyKiconverter/EasyKiConverter/blob/master/LICENSE).

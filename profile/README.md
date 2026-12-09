@@ -1,38 +1,19 @@
 # EasyKiConverter
 
-简体中文 | [English](README_en.md)
+简体中文 | [English](https://github.com/EasyKiconverter/.github/blob/main/profile/README_en.md)
 
-**面向电子工程师的开源 EDA 转换工具与基础设施。**
+EasyKiConverter 帮助你把立创商城（LCSC）和 EasyEDA 的元器件数据转换为 EDA 库，减少手动绘制符号和封装的工作。
 
-EasyKiconverter 是围绕 EasyKiConverter 转换器及其衍生开源项目建立的 GitHub 组织，致力于为电子工程师提供元件数据获取、格式转换、验证和 EDA 工作流集成工具。
+主项目提供桌面界面和命令行工具，支持 Windows、Linux 和 macOS。已发布版本包含 KiCad 和 Altium 库导出；具体格式、功能及限制请查看对应版本的说明。
 
-## 当前项目
+- [项目源码与使用说明](https://github.com/EasyKiconverter/EasyKiConverter)
+- [下载发行版](https://github.com/EasyKiconverter/EasyKiConverter/releases)
+- [在线文档](https://easykiconverter.github.io/EasyKiConverter/)
 
-* [EasyKiConverter](https://github.com/EasyKiconverter/EasyKiConverter) — 基于 Qt 6 / C++17 的桌面与 CLI 转换器，用于处理 LCSC 和 EasyEDA 元件数据
-* [项目文档](https://easykiconverter.github.io/EasyKiConverter/)
-* [版本发布](https://github.com/EasyKiconverter/EasyKiConverter/releases)
-* [社区讨论](https://github.com/EasyKiconverter/EasyKiConverter/discussions)
-* [参与贡献](https://github.com/EasyKiconverter/EasyKiConverter/blob/master/docs/developer/CONTRIBUTING.md)
+## 参与项目
 
-## 组织发展方向
+如果你遇到问题或有改进想法，欢迎提交 [Issue](https://github.com/EasyKiconverter/EasyKiConverter/issues)、参与 [Discussion](https://github.com/EasyKiconverter/EasyKiConverter/discussions)，或加入 [邮件群组](https://groups.google.com/g/easykiconverter)。
 
-组织未来可能围绕转换器创建和维护以下配套项目：
+我们欢迎代码、测试和文档方面的贡献，也欢迎使用 AI 辅助开发。开始之前，可以先阅读[贡献指南](https://github.com/EasyKiconverter/EasyKiConverter/blob/master/docs/developer/CONTRIBUTING.md)和 [AI 辅助贡献说明](https://github.com/EasyKiconverter/EasyKiConverter/issues/238)。
 
-* 官方项目网站和文档门户
-* 用于应用集成和自动化流程的可复用转换库与 SDK
-* 格式测试集、参考数据和验证工具
-* 用于打包、数据处理和 EDA 工作流的辅助工具
-
-这些项目将在实际创建并具备使用条件后分别公布。规划中的项目不代表当前已经存在或可用的产品。
-
-## 能力边界
-
-当前最新稳定版 EasyKiConverter 提供 KiCad 库导出功能。
-
-`master` 分支用于开发统一中间表示和 Altium Designer 库导出能力。使用稳定安装包时，请以对应 Release 说明为准，不要将开发分支能力视为稳定版承诺。
-
-## 平台与许可证
-
-项目为 **Windows · Linux · macOS** 的受支持架构提供发布包。
-
-EasyKiConverter 使用 [GPL3.0](https://github.com/EasyKiconverter/EasyKiConverter/blob/master/LICENSE) 授权。
+EasyKiConverter 采用 [GPL-3.0](https://github.com/EasyKiconverter/EasyKiConverter/blob/master/LICENSE) 许可证。
